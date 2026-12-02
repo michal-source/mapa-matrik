@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7246",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7246",
+ "signature": "N, O, Z Moravské Budějovice – Jackov 1786–1824, kniha č. 10670",
+ "parish": "Moravské Budějovice – Jackov",
+ "records": {
+  "N": "1786–1824",
+  "O": "1786–1824",
+  "Z": "1786–1824"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1806
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1786
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

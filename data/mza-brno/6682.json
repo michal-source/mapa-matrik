@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6682",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6682",
+ "signature": "N, O, Z Rudíkov 1740–1785, kniha č. 10865",
+ "parish": "Rudíkov",
+ "records": {
+  "N": "1740–1785",
+  "O": "1740–1785",
+  "Z": "1740–1785"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1783
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1785
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

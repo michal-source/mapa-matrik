@@ -14,6 +14,12 @@
    "scan": 42,
    "type": "Z",
    "year": 1813
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1813,
+   "by": "michal-source"
   }
  ],
  "sources": [

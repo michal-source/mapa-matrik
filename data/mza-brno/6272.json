@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6272",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6272",
+ "signature": "O Červená Lhota 1785–1837, kniha č. 10164",
+ "parish": "Červená Lhota",
+ "records": {
+  "O": "1785–1837"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1819
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

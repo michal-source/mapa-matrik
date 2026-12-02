@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7586",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7586",
+ "signature": "N Kamenice u Jihlavy 1731–1766, kniha č. 6603",
+ "parish": "Kamenice u Jihlavy",
+ "records": {
+  "N": "1731–1766"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1739
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1759
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

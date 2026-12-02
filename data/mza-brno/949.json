@@ -24,6 +24,12 @@
    "scan": 95,
    "type": "Z",
    "year": 1867
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1801,
+   "by": "michal-source"
   }
  ],
  "sources": [

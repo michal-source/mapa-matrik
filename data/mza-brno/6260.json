@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6260",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6260",
+ "signature": "N, O, Z Častohostice 1733–1784, kniha č. 10144",
+ "parish": "Častohostice",
+ "records": {
+  "N": "1733–1784",
+  "O": "1733–1784",
+  "Z": "1733–1784"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1739
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1762
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1748
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1774
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

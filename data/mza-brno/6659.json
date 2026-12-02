@@ -29,6 +29,12 @@
    "scan": 17,
    "type": "O",
    "year": 1826
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1800,
+   "by": "michal-source"
   }
  ],
  "sources": [

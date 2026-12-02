@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6896",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6896",
+ "signature": "Z Brtnice 1784–1803, kniha č. 6299",
+ "parish": "Brtnice",
+ "records": {
+  "Z": "1784–1803"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1801
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

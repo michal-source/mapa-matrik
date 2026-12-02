@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7596",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7596",
+ "signature": "Z Kamenice u Jihlavy 1715–1766, kniha č. 6618",
+ "parish": "Kamenice u Jihlavy",
+ "records": {
+  "Z": "1715–1766"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1760
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

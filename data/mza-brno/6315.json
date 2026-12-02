@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6315",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6315",
+ "signature": "N/O/Z Heraltice 1737–1785, kniha č. 10242",
+ "parish": "Heraltice",
+ "records": {
+  "N": "1737–1785",
+  "O": "1737–1785",
+  "Z": "1737–1785"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1763
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1767
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1770
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1753
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1756
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

@@ -29,6 +29,12 @@
    "scan": 58,
    "type": "N",
    "year": 1798
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1800,
+   "by": "michal-source"
   }
  ],
  "order": "mixed",

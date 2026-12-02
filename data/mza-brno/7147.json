@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7147",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7147",
+ "signature": "Z Velký Újezd 1824–1880, kniha č. 11091",
+ "parish": "Velký Újezd",
+ "records": {
+  "Z": "1824–1880"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1832
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

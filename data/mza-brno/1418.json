@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1418",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1418",
+ "signature": "Z Hostim 1784–1872, kniha č. 13793",
+ "parish": "Hostim",
+ "records": {
+  "Z": "1784–1872"
+ },
+ "points": [
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1861
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1841
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

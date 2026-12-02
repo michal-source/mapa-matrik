@@ -24,6 +24,12 @@
    "scan": 187,
    "type": "N",
    "year": 1829
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1785,
+   "by": "michal-source"
   }
  ],
  "sources": [

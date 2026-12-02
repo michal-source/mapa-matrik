@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7154",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7154",
+ "signature": "N, O, Z Vladislav 1727–1784, kniha č. 11100 (I. díl)",
+ "parish": "Vladislav",
+ "records": {
+  "N": "1727–1784",
+  "O": "1727–1784",
+  "Z": "1727–1784"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1765
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1780
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1752
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

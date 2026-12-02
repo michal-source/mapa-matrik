@@ -29,6 +29,12 @@
    "scan": 68,
    "type": "Z",
    "year": 1814
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1806,
+   "by": "michal-source"
   }
  ],
  "order": "mixed",

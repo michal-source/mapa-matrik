@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1379",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1379",
+ "signature": "N, O, Z Hostim 1716–1787, kniha č. 13780",
+ "parish": "Hostim",
+ "records": {
+  "N": "1716–1787",
+  "O": "1716–1787",
+  "Z": "1716–1787"
+ },
+ "points": [
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1782
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

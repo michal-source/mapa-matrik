@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6622",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6622",
+ "signature": "N Měřín 1785–1813, kniha č. 15776",
+ "parish": "Měřín",
+ "records": {
+  "N": "1785–1813"
+ },
+ "points": [
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1797
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

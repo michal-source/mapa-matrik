@@ -14,6 +14,12 @@
    "scan": 119,
    "type": "N",
    "year": 1813
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1784,
+   "by": "michal-source"
   }
  ],
  "sources": [

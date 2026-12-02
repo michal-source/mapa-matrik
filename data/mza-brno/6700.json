@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6700",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6700",
+ "signature": "O Měřín 1785–1836, kniha č. 15787",
+ "parish": "Měřín",
+ "records": {
+  "O": "1785–1836"
+ },
+ "points": [
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1785
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1793
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

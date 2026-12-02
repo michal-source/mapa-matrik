@@ -29,6 +29,36 @@
    "scan": 53,
    "type": "O",
    "year": 1828
+  },
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1787,
+   "by": "michal-source"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1788,
+   "by": "michal-source"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1830,
+   "by": "michal-source"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1805,
+   "by": "michal-source"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1832,
+   "by": "michal-source"
   }
  ],
  "sources": [

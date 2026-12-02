@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6463",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6463",
+ "signature": "Z Koněšín 1784–1845, kniha č. 10545",
+ "parish": "Koněšín",
+ "records": {
+  "Z": "1784–1845"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1814
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

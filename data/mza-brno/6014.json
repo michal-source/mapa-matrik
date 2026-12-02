@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6014",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6014",
+ "signature": "N 1670–1731, O 1671–1705 Kamenice u Jihlavy, kniha č. 6602",
+ "parish": "",
+ "records": {
+  "N": "1670–1731"
+ },
+ "points": [
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1709
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1710
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1713
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1714
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1716
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1717
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1719
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1722
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1723
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1726
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1730
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

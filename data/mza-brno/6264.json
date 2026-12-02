@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6264",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6264",
+ "signature": "O Častohostice 1784–1887, kniha č. 10150",
+ "parish": "Častohostice",
+ "records": {
+  "O": "1784–1887"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1788
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1811
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1849
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

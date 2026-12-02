@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6261",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6261",
+ "signature": "N Častohostice 1784–1830, kniha č. 10145",
+ "parish": "Častohostice",
+ "records": {
+  "N": "1784–1830"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1788
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1789
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

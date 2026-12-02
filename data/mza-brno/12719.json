@@ -24,6 +24,12 @@
    "scan": 48,
    "type": "Z",
    "year": 1917
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1897,
+   "by": "michal-source"
   }
  ],
  "sources": [

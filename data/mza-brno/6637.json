@@ -44,6 +44,12 @@
    "scan": 163,
    "type": "Z",
    "year": 1893
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1878,
+   "by": "michal-source"
   }
  ],
  "order": "mixed",

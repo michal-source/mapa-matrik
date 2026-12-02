@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1939",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1939",
+ "signature": "N Olbramkostel 1784–1822, kniha č. 14317",
+ "parish": "Olbramkostel",
+ "records": {
+  "N": "1784–1822"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1805
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

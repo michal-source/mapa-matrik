@@ -44,6 +44,12 @@
    "scan": 28,
    "type": "Z",
    "year": 1878
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1860,
+   "by": "michal-source"
   }
  ],
  "sources": [

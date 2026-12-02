@@ -19,6 +19,18 @@
    "scan": 95,
    "type": "N",
    "year": 1785
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1774,
+   "by": "michal-source"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1783,
+   "by": "michal-source"
   }
  ],
  "sources": [

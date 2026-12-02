@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6602",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6602",
+ "signature": "N Měřín 1760–1784, kniha č. 15775",
+ "parish": "Měřín",
+ "records": {
+  "N": "1760–1784"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1770
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

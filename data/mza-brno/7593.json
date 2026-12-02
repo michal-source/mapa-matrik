@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7593",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7593",
+ "signature": "O Kamenice u Jihlavy 1706–1766, kniha č. 6613",
+ "parish": "Kamenice u Jihlavy",
+ "records": {
+  "O": "1706–1766"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1708
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1731
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1758
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

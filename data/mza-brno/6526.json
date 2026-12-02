@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6526",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6526",
+ "signature": "O Mohelno 1784–1831, kniha č. 10645",
+ "parish": "Mohelno",
+ "records": {
+  "O": "1784–1831"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1806
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

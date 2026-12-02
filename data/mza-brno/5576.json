@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5576",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5576",
+ "signature": "N/O/Z Heřmanov 1785–1826, kniha č. 15591",
+ "parish": "Heřmanov",
+ "records": {
+  "N": "1785–1826",
+  "O": "1785–1826",
+  "Z": "1785–1826"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1798
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}

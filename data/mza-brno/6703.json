@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6703",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6703",
+ "signature": "Z Měřín 1785–1813, kniha č. 15793",
+ "parish": "Měřín",
+ "records": {
+  "Z": "1785–1813"
+ },
+ "points": [
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1797
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-02"
+  }
+ ]
+}
