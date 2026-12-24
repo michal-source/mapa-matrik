@@ -36,6 +36,78 @@
    "scan": 195,
    "type": "O",
    "year": 1756
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1751,
+   "by": "michal-source"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1753,
+   "by": "michal-source"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1747,
+   "by": "michal-source"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1769,
+   "by": "michal-source"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1774,
+   "by": "michal-source"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1747,
+   "by": "michal-source"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1758,
+   "by": "michal-source"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1758,
+   "by": "michal-source"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1769,
+   "by": "michal-source"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1771,
+   "by": "michal-source"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1773,
+   "by": "michal-source"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1785,
+   "by": "michal-source"
   }
  ],
  "sources": [

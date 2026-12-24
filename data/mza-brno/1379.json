@@ -16,6 +16,36 @@
    "scan": 186,
    "type": "N",
    "year": 1782
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1723,
+   "by": "michal-source"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1751,
+   "by": "michal-source"
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1742,
+   "by": "michal-source"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1782,
+   "by": "michal-source"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1765,
+   "by": "michal-source"
   }
  ],
  "sources": [

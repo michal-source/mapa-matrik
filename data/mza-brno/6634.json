@@ -40,6 +40,12 @@
    "scan": 82,
    "type": "O",
    "year": 1806
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1785,
+   "by": "michal-source"
   }
  ],
  "order": "mixed",

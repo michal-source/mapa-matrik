@@ -14,6 +14,12 @@
    "scan": 26,
    "type": "Z",
    "year": 1836
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1836,
+   "by": "michal-source"
   }
  ],
  "sources": [

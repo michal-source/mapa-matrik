@@ -47,6 +47,18 @@
    "year": 1742,
    "months": "X",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1749,
+   "by": "michal-source"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1755,
+   "by": "michal-source"
   }
  ],
  "sources": [

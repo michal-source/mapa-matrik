@@ -19,6 +19,18 @@
    "scan": 162,
    "type": "N",
    "year": 1775
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1721,
+   "by": "michal-source"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1746,
+   "by": "michal-source"
   }
  ],
  "sources": [

@@ -24,6 +24,12 @@
    "scan": 108,
    "type": "O",
    "year": 1887
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1857,
+   "by": "michal-source"
   }
  ],
  "order": "mixed",
