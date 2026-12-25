@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12424",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12424",
+ "signature": "Starý Knín 16",
+ "parish": "Starý Knín",
+ "records": {
+  "N": "1797"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

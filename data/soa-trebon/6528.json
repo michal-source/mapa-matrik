@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6528",
+ "url": "https://digi.ceskearchivy.cz/6528",
+ "signature": "Podsrp 3",
+ "parish": "Podsrp",
+ "records": {
+  "O": "1786–1885"
+ },
+ "district": "Strakonice",
+ "scans": 199,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1792,
+   "place": "Podsrp",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

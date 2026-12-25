@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6688",
+ "url": "https://digi.ceskearchivy.cz/6688",
+ "signature": "Prachatice 52",
+ "parish": "Prachatice",
+ "records": {
+  "iO": "1634–1784",
+  "iZ": "1686–1784"
+ },
+ "district": "Prachatice",
+ "scans": 144,
+ "points": [
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1639,
+   "year_to": 1688,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1690,
+   "year_to": 1784,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1692,
+   "year_to": 1767,
+   "letters": "G",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1637,
+   "letters": "J",
+   "note": "začátek písmene",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

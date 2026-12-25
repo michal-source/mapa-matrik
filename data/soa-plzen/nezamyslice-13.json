@@ -7,16 +7,34 @@
  "signature": "Nezamyslice 13",
  "parish": "Nezamyslice",
  "records": {
-  "O": "1762"
+  "O": "1733–1762"
  },
  "scans": 65,
  "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1733,
+   "by": "schranka"
+  },
   {
    "scan": 18,
    "type": "O",
    "year": 1762,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1756,
+   "by": "schranka"
   }
  ],
  "notes": [
@@ -26,6 +44,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

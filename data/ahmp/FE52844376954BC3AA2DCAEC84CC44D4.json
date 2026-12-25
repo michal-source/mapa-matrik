@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "FE52844376954BC3AA2DCAEC84CC44D4",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink?xid=FE52844376954BC3AA2DCAEC84CC44D4",
+ "signature": "OSPVIN Z1 Královské Vinohrady",
+ "parish": "OSPVIN Z1 Královské Vinohrady",
+ "records": {
+  "Z": "1884–1921"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1896,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

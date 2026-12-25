@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "budetice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/budetice-02",
+ "signature": "Budětice 02",
+ "parish": "Budětice",
+ "records": {
+  "N": "1686–1693",
+  "Z": "1680–1684"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1688,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1693,
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1684,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1680,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 74
+}

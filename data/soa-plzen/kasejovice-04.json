@@ -604,12 +604,22 @@
    "year": 1705,
    "months": "XI–XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1722,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

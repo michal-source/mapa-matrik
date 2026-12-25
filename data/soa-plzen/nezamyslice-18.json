@@ -35,6 +35,18 @@
  "scans": 349,
  "points": [
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1804,
+   "by": "schranka"
+  },
+  {
    "scan": 77,
    "type": "Z",
    "year": 1837,
@@ -54,6 +66,20 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 103,
+   "type": "Z",
+   "year": 1840,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1845,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 111,
    "type": "Z",
    "year": 1795,
@@ -63,6 +89,13 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 209,
+   "type": "Z",
+   "year": 1810,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 216,
    "type": "Z",
    "year": 1825,
@@ -70,6 +103,27 @@
    "page": "fol. 259",
    "place": "Kejnice",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1840,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1808,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1810,
+   "months": "V",
+   "by": "rudakvapil"
   },
   {
    "scan": 278,
@@ -97,48 +151,6 @@
    "page": "376",
    "place": "Žichovice",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 103,
-   "type": "Z",
-   "year": 1840,
-   "months": "V",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 106,
-   "type": "Z",
-   "year": 1845,
-   "months": "III",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 209,
-   "type": "Z",
-   "year": 1810,
-   "months": "X",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 226,
-   "type": "Z",
-   "year": 1840,
-   "months": "III",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 255,
-   "type": "Z",
-   "year": 1808,
-   "months": "III",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 258,
-   "type": "Z",
-   "year": 1810,
-   "months": "V",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -149,6 +161,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

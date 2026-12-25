@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nove-mitrovice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/nove-mitrovice-08",
+ "signature": "Nové Mitrovice 08",
+ "parish": "Nové Mitrovice",
+ "records": {
+  "O": "1810"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1810,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 66
+}

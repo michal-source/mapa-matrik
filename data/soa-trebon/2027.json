@@ -11,6 +11,23 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "XII–II",
+   "page": "20–21",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1815,
+   "months": "VII–VIII",
+   "page": "26–27",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 73,
    "type": "N",
    "year": 1823,
@@ -29,6 +46,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

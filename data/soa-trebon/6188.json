@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6188",
+ "url": "https://digi.ceskearchivy.cz/6188",
+ "signature": "Opařany 8",
+ "parish": "Opařany",
+ "records": {
+  "O": "1813–1826"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

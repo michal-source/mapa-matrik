@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8944",
+ "url": "https://digi.ceskearchivy.cz/8944",
+ "signature": "Žirovnice 21",
+ "parish": "Žirovnice",
+ "records": {
+  "Z": "1890–1906"
+ },
+ "points": [
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -7,11 +7,35 @@
  "signature": "Postupice 03 – N 1717–1741 (chronologicky; 7–9/1725 = sn. 77",
  "parish": "Postupice 03 – N 1717–1741 (chronologicky; 7–9/1725 = sn.",
  "records": {
-  "N": "1725–1738",
+  "N": "1722–1738",
   "O": "1718–1742",
-  "Z": "1741"
+  "Z": "1718–1745"
  },
  "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1722,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1722,
+   "by": "schranka"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1724,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1725,
+   "by": "schranka"
+  },
   {
    "scan": 77,
    "type": "N",
@@ -25,9 +49,27 @@
    "by": "schranka"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
    "scan": 107,
    "type": "N",
    "year": 1728,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1730,
    "by": "schranka"
   },
   {
@@ -61,6 +103,12 @@
    "by": "schranka"
   },
   {
+   "scan": 209,
+   "type": "O",
+   "year": 1722,
+   "by": "schranka"
+  },
+  {
    "scan": 217,
    "type": "O",
    "year": 1726,
@@ -70,6 +118,12 @@
    "scan": 219,
    "type": "O",
    "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1728,
    "by": "schranka"
   },
   {
@@ -139,9 +193,75 @@
    "by": "schranka"
   },
   {
+   "scan": 358,
+   "type": "Z",
+   "year": 1718,
+   "by": "schranka"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1722,
+   "by": "schranka"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 391,
+   "type": "Z",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
+   "scan": 395,
+   "type": "Z",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
+   "scan": 396,
+   "type": "Z",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 397,
+   "type": "Z",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 428,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
    "scan": 433,
    "type": "Z",
    "year": 1741,
+   "by": "schranka"
+  },
+  {
+   "scan": 448,
+   "type": "Z",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 456,
+   "type": "Z",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 461,
+   "type": "Z",
+   "year": 1745,
    "by": "schranka"
   }
  ],
@@ -153,6 +273,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

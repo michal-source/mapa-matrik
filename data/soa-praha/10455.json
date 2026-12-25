@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10455",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10455",
+ "signature": "Tmaň 01",
+ "parish": "Tmaň",
+ "records": {
+  "N": "1693–1706",
+  "Z": "1708"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1693,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1706,
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1708,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

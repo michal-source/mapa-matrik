@@ -14,7 +14,7 @@
   "Čížkov": 24074
  },
  "records": {
-  "O": "1751–1767"
+  "O": "1751–1775"
  },
  "scans": 48,
  "language": "čeština, latina",
@@ -243,6 +243,12 @@
    "year": 1767,
    "months": "I–XI",
    "by": "ochaloup"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1775,
+   "by": "schranka"
   }
  ],
  "notes": [
@@ -253,6 +259,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

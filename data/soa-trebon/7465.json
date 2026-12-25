@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7465",
+ "url": "https://digi.ceskearchivy.cz/7465",
+ "signature": "Strakonice 48",
+ "parish": "Strakonice",
+ "records": {
+  "iN": "1784–1805",
+  "iO": "1784–1805",
+  "iZ": "1784–1805"
+ },
+ "district": "Strakonice",
+ "scans": 113,
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1784,
+   "letters": "A",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1790,
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1805,
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1784,
+   "letters": "O",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1790,
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1800,
+   "letters": "P",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

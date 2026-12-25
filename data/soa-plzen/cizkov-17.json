@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cizkov-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/cizkov-17",
+ "signature": "Čížkov 17",
+ "parish": "Čížkov",
+ "records": {
+  "Z": "1738"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1738,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 279
+}

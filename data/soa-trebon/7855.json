@@ -9,7 +9,7 @@
  "records": {
   "O": "1708",
   "Z": "1705",
-  "N": "1701–1715"
+  "N": "1701–1717"
  },
  "points": [
   {
@@ -25,15 +25,45 @@
    "by": "schranka"
   },
   {
+   "scan": 29,
+   "type": "N",
+   "year": 1704,
+   "by": "schranka"
+  },
+  {
    "scan": 53,
    "type": "N",
    "year": 1707,
    "by": "schranka"
   },
   {
+   "scan": 69,
+   "type": "N",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
    "scan": 116,
    "type": "N",
    "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1717,
+   "by": "schranka"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1708,
    "by": "schranka"
   },
   {
@@ -53,6 +83,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "places": [

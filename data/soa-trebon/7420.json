@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7420",
+ "url": "https://digi.ceskearchivy.cz/7420",
+ "signature": "Strakonice 3",
+ "parish": "Strakonice",
+ "records": {
+  "N": "1716–1769"
+ },
+ "district": "Strakonice",
+ "scans": 387,
+ "order": "by_village",
+ "notes": [
+  "Nejdřív město, pak předměstí a vsi s vlastním číslováním stran."
+ ],
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "page": "32–33",
+   "place": "Strakonice",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "page": "69–70",
+   "place": "Strakonice",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "page": "22–23",
+   "place": "Strakonice",
+   "note": "ulice Bezděkov a Žabokrty, vlastní číslování stran",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1736,
+   "months": "III–VII",
+   "page": "34–35",
+   "place": "Strakonice",
+   "note": "ulice Bezděkov a Žabokrty, vlastní číslování stran",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "IX–IX",
+   "page": "36–37",
+   "place": "Strakonice",
+   "note": "ulice Bezděkov a Žabokrty, vlastní číslování stran",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "IX–III",
+   "place": "Strakonice",
+   "note": "ulice Bezděkov a Žabokrty, vlastní číslování stran",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1760,
+   "year_to": 1767,
+   "page": "178–179",
+   "place": "Hajská",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

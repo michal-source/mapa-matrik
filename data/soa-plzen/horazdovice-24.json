@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horazdovice-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/horazdovice-24",
+ "signature": "Horažďovice 24",
+ "parish": "Horažďovice",
+ "records": {
+  "iN": "1668–1784",
+  "iO": "1668–1784"
+ },
+ "district": "Klatovy",
+ "scans": 68,
+ "notes": [
+  "U každého písmene křty a svatby (podle ženicha); Tomus I = Horažďovice 05, II = 07, III = 08."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1701,
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1718,
+   "year_to": 1763,
+   "page": "6–7",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1763,
+   "year_to": 1784,
+   "page": "8–9",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1668,
+   "year_to": 1698,
+   "page": "10–11",
+   "letters": "C–Č",
+   "note": "vpravo svatby 1671–1780",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1668,
+   "year_to": 1699,
+   "page": "22–23",
+   "letters": "F",
+   "note": "dole a vpravo svatby 1676–1782",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1701,
+   "year_to": 1741,
+   "page": "24–25",
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1741,
+   "year_to": 1783,
+   "page": "26–27",
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1701,
+   "page": "28–29",
+   "letters": "G",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

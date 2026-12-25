@@ -51,6 +51,48 @@
    "by": "vmachek"
   },
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
    "scan": 233,
    "type": "N",
    "year": 1778,
@@ -84,6 +126,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-14"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

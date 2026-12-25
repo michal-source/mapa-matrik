@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "984BA463C7F747A8AEEB57EEB1BA2F74",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=984BA463C7F747A8AEEB57EEB1BA2F74",
+ "signature": "SM O13 Smíchov Filipa Jakuba",
+ "parish": "SM O13 Smíchov Filipa Jakuba",
+ "records": {
+  "O": "1884–1890"
+ },
+ "points": [
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1886,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

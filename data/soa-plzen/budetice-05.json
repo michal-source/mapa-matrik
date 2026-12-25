@@ -45,11 +45,35 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 83,
+   "type": "N",
+   "year": 1778,
+   "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
    "scan": 132,
    "type": "O",
    "year": 1773,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1762,
+   "by": "schranka"
   },
   {
    "scan": 174,
@@ -74,6 +98,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

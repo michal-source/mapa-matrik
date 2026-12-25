@@ -32,6 +32,18 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1703,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1720,
@@ -40,12 +52,46 @@
    "place": "Kejnice",
    "note": "Kejnice sn. 62–90, Čimice sn. 190–240",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1703,
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1700,
+   "by": "schranka"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-11-27"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

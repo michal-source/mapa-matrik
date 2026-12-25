@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8581",
+ "url": "https://digi.ceskearchivy.cz/8581",
+ "signature": "Volyně 40",
+ "parish": "Volyně",
+ "records": {
+  "Z": "1814–1903"
+ },
+ "district": "Strakonice",
+ "scans": 65,
+ "order": "chronological",
+ "places": [
+  "Nišovice"
+ ],
+ "place_codes": {
+  "Nišovice": 104639
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1847,
+   "months": "V–VI",
+   "page": "16",
+   "place": "Nišovice",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

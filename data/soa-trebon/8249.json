@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8249",
+ "url": "https://digi.ceskearchivy.cz/8249",
+ "signature": "Veselíčko 8",
+ "parish": "Veselíčko",
+ "records": {
+  "Z": "1806–1858"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1831,
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1833,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

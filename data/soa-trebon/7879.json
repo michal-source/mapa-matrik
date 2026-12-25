@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "O",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
    "scan": 43,
    "type": "O",
    "year": 1758,
@@ -20,6 +26,18 @@
    "scan": 57,
    "type": "O",
    "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1768,
    "by": "schranka"
   },
   {
@@ -33,6 +51,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "places": [

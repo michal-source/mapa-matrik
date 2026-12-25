@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6773",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6773",
+ "signature": "Kondrac 02 – N 1716–1742 (chronologicky; pag. 235–236 = 7–12/1740 = sn. 125",
+ "parish": "Kondrac 02 – N 1716–1742 (chronologicky; pag. 235–236 = 7–12/1740 = sn.",
+ "records": {
+  "N": "1721–1742"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

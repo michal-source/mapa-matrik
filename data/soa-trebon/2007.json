@@ -18,6 +18,18 @@
    "by": "matriky-index"
   },
   {
+   "scan": 140,
+   "type": "N",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1815,
+   "by": "schranka"
+  },
+  {
    "scan": 162,
    "type": "N",
    "year": 1824,
@@ -38,6 +50,10 @@
   {
    "by": "schranka",
    "date": "2026-11-16"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

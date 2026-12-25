@@ -16,12 +16,28 @@
    "year": 1711,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1746,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

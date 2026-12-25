@@ -11,6 +11,18 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1759,
+   "by": "bchts"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1761,
+   "by": "bchts"
+  },
+  {
    "scan": 31,
    "type": "N",
    "year": 1763,
@@ -18,11 +30,35 @@
    "by": "matriky-index"
   },
   {
+   "scan": 35,
+   "type": "N",
+   "year": 1763,
+   "by": "bchts"
+  },
+  {
    "scan": 40,
    "type": "N",
    "year": 1764,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1767,
+   "by": "bchts"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1768,
+   "by": "bchts"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1772,
+   "by": "bchts"
   },
   {
    "scan": 94,
@@ -39,11 +75,41 @@
    "by": "matriky-index"
   },
   {
+   "scan": 102,
+   "type": "N",
+   "year": 1777,
+   "by": "bchts"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1777,
+   "by": "bchts"
+  },
+  {
    "scan": 123,
    "type": "N",
    "year": 1780,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1781,
+   "by": "bchts"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1782,
+   "by": "bchts"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1783,
+   "by": "bchts"
   }
  ],
  "sources": [

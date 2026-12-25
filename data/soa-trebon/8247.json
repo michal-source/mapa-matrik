@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8247",
+ "url": "https://digi.ceskearchivy.cz/8247",
+ "signature": "Veselíčko 6",
+ "parish": "Veselíčko",
+ "records": {
+  "O": "1845–1871"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1849,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

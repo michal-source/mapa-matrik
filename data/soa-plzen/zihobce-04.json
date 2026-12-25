@@ -7,9 +7,16 @@
  "signature": "Žihobce 04, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Žihobce",
  "records": {
-  "N": "1817"
+  "N": "1817",
+  "O": "1827"
  },
  "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1827,
+   "by": "schranka"
+  },
   {
    "scan": 45,
    "type": "N",
@@ -22,6 +29,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

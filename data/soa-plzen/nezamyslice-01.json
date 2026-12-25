@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nezamyslice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/nezamyslice-01",
+ "signature": "Nezamyslice 01",
+ "parish": "Nezamyslice",
+ "records": {
+  "O": "1676–1686",
+  "N": "1681"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1681,
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1676,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 168
+}

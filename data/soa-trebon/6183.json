@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6183",
+ "url": "https://digi.ceskearchivy.cz/6183",
+ "signature": "Opařany 3",
+ "parish": "Opařany",
+ "records": {
+  "N": "1829–1842"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1832,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

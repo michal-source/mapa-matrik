@@ -37,6 +37,12 @@
    "by": "schranka"
   },
   {
+   "scan": 216,
+   "type": "O",
+   "year": 1790,
+   "by": "schranka"
+  },
+  {
    "scan": 233,
    "type": "O",
    "year": 1800,
@@ -81,6 +87,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-19"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "scans": 426

@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13019",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13019",
+ "signature": "Praskolesy 01",
+ "parish": "Praskolesy",
+ "records": {
+  "N": "1724–1784",
+  "O": "1724–1784",
+  "Z": "1724–1784"
+ },
+ "points": [
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 576
+}

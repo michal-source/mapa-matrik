@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horazdovice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/horazdovice-07",
+ "signature": "Horažďovice 07",
+ "parish": "Horažďovice",
+ "records": {
+  "N": "1748–1777",
+  "O": "1748–1777",
+  "Z": "1748–1777"
+ },
+ "district": "Klatovy",
+ "scans": 286,
+ "language": "latina",
+ "index": {
+  "volume": "soa-plzen/horazdovice-24"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1775,
+   "months": "VI–XI",
+   "page": "fol. 121",
+   "place": "Horažďovice",
+   "note": "předměstí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1776,
+   "months": "VII–X",
+   "page": "fol. 123",
+   "place": "Horažďovice",
+   "note": "předměstí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1776,
+   "months": "X–XII",
+   "place": "Horažďovice",
+   "note": "předměstí",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

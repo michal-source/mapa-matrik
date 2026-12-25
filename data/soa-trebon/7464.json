@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7464",
+ "url": "https://digi.ceskearchivy.cz/7464",
+ "signature": "Strakonice 47",
+ "parish": "Strakonice",
+ "records": {
+  "iN": "1729–1784",
+  "iO": "1729–1784",
+  "iZ": "1729–1784"
+ },
+ "district": "Strakonice",
+ "scans": 126,
+ "notes": [
+  "Sloupce křty, svatby (ženich) a úmrtí vedle sebe; čísla v rejstříku jsou strany knih. Číslo v adrese portálu se liší od čísla snímku (Snímek 21 = adresa 126, Snímek 22 = adresa 16)."
+ ],
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "letters": "E",
+   "note": "sloupce křty, svatby a úmrtí vedle sebe",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1737,
+   "letters": "F",
+   "note": "sloupce křty, svatby a úmrtí vedle sebe",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1737,
+   "year_to": 1752,
+   "letters": "F",
+   "note": "sloupce křty, svatby a úmrtí vedle sebe",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1773,
+   "letters": "F",
+   "note": "sloupce křty, svatby a úmrtí vedle sebe",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1784,
+   "letters": "F",
+   "note": "sloupce křty, svatby a úmrtí vedle sebe",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1729,
+   "letters": "F–G",
+   "note": "konec F, začátek G od roku 1729",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

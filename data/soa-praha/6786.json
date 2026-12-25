@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6786",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6786",
+ "signature": "Kondrac 15 – Z 1806–1840 (po vsích; Dub pag. 137–160: pag. 146–147 = 1817–1818 = sn. 71",
+ "parish": "Kondrac 15 – Z 1806–1840 (po vsích; Dub pag. 137–160: pag. 146–147 = 1817–1818 = sn.",
+ "records": {
+  "Z": "1817–1819"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

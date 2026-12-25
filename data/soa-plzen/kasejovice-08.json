@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kasejovice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/kasejovice-08",
+ "signature": "Kasejovice 08",
+ "parish": "Kasejovice",
+ "records": {
+  "O": "1747–1785"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1747,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 185
+}

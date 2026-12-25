@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9796",
+ "url": "https://digi.ceskearchivy.cz/9796",
+ "signature": "Dráchov 10A",
+ "parish": "Dráchov",
+ "records": {
+  "N": "1898–1919"
+ },
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1901,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8243",
+ "url": "https://digi.ceskearchivy.cz/8243",
+ "signature": "Veselíčko 2",
+ "parish": "Veselíčko",
+ "records": {
+  "N": "1822–1852"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1825,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1833,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1838,
+   "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1840,
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1842,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1850,
+   "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1850,
+   "by": "schranka"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

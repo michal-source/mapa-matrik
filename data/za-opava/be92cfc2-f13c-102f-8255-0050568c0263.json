@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92cfc2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92cfc2-f13c-102f-8255-0050568c0263",
+ "signature": "U IV 3",
+ "parish": "Libina",
+ "records": {
+  "N": "1701–1759",
+  "O": "1701–1759",
+  "Z": "1701–1759"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1710,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1731,
+   "place": "Třemešek",
+   "by": "schranka"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1739,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 262,
+   "type": "N",
+   "year": 1754,
+   "place": "Oskava",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 529,
+ "places": [
+  "Libina",
+  "Oskava",
+  "Mladoňov",
+  "Třemešek",
+  "Mostkov"
+ ]
+}

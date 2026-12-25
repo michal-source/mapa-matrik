@@ -17,16 +17,92 @@
    "by": "schranka"
   },
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1747,
+   "months": "III–V",
+   "page": "67–68",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 47,
    "type": "N",
    "year": 1749,
    "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "page": "115–116",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1752,
+   "months": "VI–VIII",
+   "page": "137–138",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1753,
+   "months": "I–II",
+   "page": "143–144",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1770,
+   "months": "XI–XII",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

@@ -19,6 +19,12 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 19,
+   "type": "Z",
+   "year": 1844,
+   "by": "schranka"
+  },
+  {
    "scan": 86,
    "type": "Z",
    "year": 1855,
@@ -33,6 +39,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

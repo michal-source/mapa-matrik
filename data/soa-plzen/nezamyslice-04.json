@@ -69,12 +69,6 @@
    "by": "ondrnovy"
   },
   {
-   "scan": 160,
-   "type": "N",
-   "year": 1777,
-   "by": "ondrnovy"
-  },
-  {
    "scan": 81,
    "type": "N",
    "year": 1766,
@@ -87,6 +81,18 @@
    "year": 1774,
    "months": "XII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1777,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1779,
+   "by": "schranka"
   },
   {
    "scan": 263,
@@ -108,6 +114,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

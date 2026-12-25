@@ -7,9 +7,33 @@
  "signature": "Domašín 06 – Z 1755–1830 (po vsích; městečko Domašín pag. 114–115 (1829–30) = sn. 90; Znosim pag. 10–11 (1809–14) = sn.",
  "parish": "Domašín 06 – Z 1755–1830 (po vsích; městečko Domašín pag. 114–115 (1829–30) = sn. 90; Znosim pag. 10–11 (1809–14) = sn.",
  "records": {
-  "Z": "1797–1810"
+  "Z": "1772–1822"
  },
  "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1783,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1795,
+   "by": "schranka"
+  },
   {
    "scan": 94,
    "type": "Z",
@@ -17,9 +41,21 @@
    "by": "schranka"
   },
   {
+   "scan": 95,
+   "type": "Z",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
    "scan": 97,
    "type": "Z",
    "year": 1810,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1822,
    "by": "schranka"
   }
  ],
@@ -27,6 +63,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

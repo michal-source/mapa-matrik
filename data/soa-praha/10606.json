@@ -7,9 +7,21 @@
  "signature": "Okrouhlice 06 – Z 1740–1805 (latinsky",
  "parish": "Okrouhlice 06 – Z 1740–1805 (latinsky",
  "records": {
-  "Z": "1756–1791"
+  "Z": "1751–1791"
  },
  "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1755,
+   "by": "schranka"
+  },
   {
    "scan": 29,
    "type": "Z",
@@ -61,6 +73,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

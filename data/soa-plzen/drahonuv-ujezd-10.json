@@ -17,30 +17,6 @@
    "by": "schranka"
   },
   {
-   "scan": 74,
-   "type": "Z",
-   "year": 1737,
-   "by": "schranka"
-  },
-  {
-   "scan": 85,
-   "type": "Z",
-   "year": 1740,
-   "by": "schranka"
-  },
-  {
-   "scan": 101,
-   "type": "Z",
-   "year": 1742,
-   "by": "schranka"
-  },
-  {
-   "scan": 122,
-   "type": "Z",
-   "year": 1746,
-   "by": "schranka"
-  },
-  {
    "scan": 8,
    "type": "Z",
    "year": 1699,
@@ -69,11 +45,35 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 74,
+   "type": "Z",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
    "scan": 116,
    "type": "Z",
    "year": 1744,
    "months": "VIII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
   }
  ],
  "sources": [

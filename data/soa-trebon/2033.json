@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2033",
+ "url": "https://digi.ceskearchivy.cz/2033",
+ "signature": "Bavorov 19",
+ "parish": "Bavorov",
+ "records": {
+  "Z": "1784–1835"
+ },
+ "district": "Strakonice",
+ "order": "chronological",
+ "places": [
+  "Bavorov"
+ ],
+ "place_codes": {
+  "Bavorov": 1171
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1821,
+   "months": "III–VII",
+   "page": "164–165",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "XII–III",
+   "page": "166–167",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1822,
+   "months": "IV–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "months": "IX–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1823,
+   "months": "III–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "VIII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1824,
+   "months": "I–IV",
+   "page": "176–177",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1832,
+   "months": "IX–X",
+   "page": "214–215",
+   "note": "cholera",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1833,
+   "months": "IV–XII",
+   "page": "218–219",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7771",
+ "url": "https://digi.ceskearchivy.cz/7771",
+ "signature": "Šebířov 3",
+ "parish": "Šebířov",
+ "records": {
+  "N": "1714–1742",
+  "O": "1714–1742",
+  "Z": "1714–1742"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1738,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

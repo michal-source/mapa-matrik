@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horazdovice-25",
+ "url": "https://www.portafontium.eu/register/soap-pn/horazdovice-25",
+ "signature": "Horažďovice 25",
+ "parish": "Horažďovice",
+ "records": {
+  "iN": "1784–1854",
+  "iO": "1784–1854",
+  "iZ": "1784–1854"
+ },
+ "district": "Klatovy",
+ "scans": 195,
+ "notes": [
+  "U každého písmene narození, úmrtí a svatby."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1793,
+   "page": "4–5",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1807,
+   "page": "6–7",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1822,
+   "year_to": 1830,
+   "page": "10–11",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1790,
+   "page": "222–223",
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 113,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1800,
+   "page": "224–225",
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 118,
+   "type": "iN",
+   "year": 1834,
+   "year_to": 1840,
+   "page": "234–235",
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 134,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1827,
+   "page": "264–265",
+   "letters": "R",
+   "note": "vlevo konec úmrtí",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

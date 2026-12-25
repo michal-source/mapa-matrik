@@ -7,8 +7,9 @@
  "signature": "Bukovník 05",
  "parish": "Bukovník",
  "records": {
-  "N": "1729–1757",
-  "O": "1754–1761"
+  "N": "1721–1758",
+  "O": "1728–1761",
+  "Z": "1728"
  },
  "scans": 349,
  "points": [
@@ -41,11 +42,59 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 64,
+   "type": "N",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
    "scan": 87,
    "type": "N",
    "year": 1745,
    "months": "VII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1727,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1758,
+   "by": "schranka"
   },
   {
    "scan": 218,
@@ -76,11 +125,35 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 240,
+   "type": "O",
+   "year": 1728,
+   "by": "schranka"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
    "scan": 256,
    "type": "O",
    "year": 1761,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1728,
+   "by": "schranka"
   }
  ],
  "notes": [
@@ -90,6 +163,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

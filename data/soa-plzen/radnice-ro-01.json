@@ -41,6 +41,19 @@
  },
  "points": [
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1696,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1683,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 87,
    "type": "N",
    "year": 1684,
@@ -75,6 +88,13 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 165,
+   "type": "O",
+   "year": 1678,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 168,
    "type": "O",
    "year": 1682,
@@ -92,6 +112,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 177,
+   "type": "O",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
    "scan": 179,
    "type": "O",
    "year": 1694,
@@ -105,20 +131,6 @@
    "year": 1700,
    "note": "„Anno Domini 1700“ vlevo nahoře – konec oddaných",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 85,
-   "type": "N",
-   "year": 1683,
-   "months": "IX",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 165,
-   "type": "O",
-   "year": 1678,
-   "months": "X",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -129,6 +141,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-03",
+ "signature": "Bukovník 03",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1691",
+  "Z": "1691–1713",
+  "O": "1693"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1693,
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1713,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

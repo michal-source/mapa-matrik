@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5534",
+ "url": "https://digi.ceskearchivy.cz/5534/1",
+ "signature": "Milevsko 2",
+ "parish": "Milevsko",
+ "records": {
+  "N": "1689–1691"
+ },
+ "points": [
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1691,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9337aa-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9337aa-f13c-102f-8255-0050568c0263",
+ "signature": "Šu X 1",
+ "parish": "Mladoňov",
+ "records": {
+  "N": "1757–1788",
+  "O": "1757–1788",
+  "Z": "1757–1788"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1764,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1767,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1768,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1769,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1771,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1772,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1777,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1778,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1763,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1758,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1763,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1766,
+   "place": "Oskava",
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1776,
+   "place": "Třemešek",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "places": [
+  "Mladoňov",
+  "Oskava",
+  "Třemešek",
+  "Václavov"
+ ]
+}

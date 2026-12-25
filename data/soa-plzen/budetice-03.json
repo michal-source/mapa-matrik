@@ -29,6 +29,49 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1707,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1711,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1719,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1720,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1713,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
    "scan": 102,
    "type": "Z",
    "year": 1736,
@@ -43,13 +86,6 @@
    "year_to": 1741,
    "page": "fol. 103",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 56,
-   "type": "N",
-   "year": 1720,
-   "months": "IX",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -60,6 +96,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

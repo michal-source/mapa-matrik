@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "95F4ED58248446CAB077CAC752427EE1",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink?xid=95F4ED58248446CAB077CAC752427EE1",
+ "signature": "OSPŽK Z1 Žižkov",
+ "parish": "OSPŽK Z1 Žižkov",
+ "records": {
+  "Z": "1898–1922"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1898,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

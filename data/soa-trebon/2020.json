@@ -20,6 +20,63 @@
  "language": "latina",
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1745,
+   "months": "VIII",
+   "page": "24–25",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1745,
+   "months": "IX",
+   "page": "28–29",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1753,
+   "months": "I–III",
+   "page": "144–145",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1753,
+   "months": "III–V",
+   "page": "146–147",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1755,
+   "months": "X–XII",
+   "page": "176–177",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1756,
+   "year_to": 1757,
+   "months": "X–IV",
+   "page": "182–183",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1758,
+   "months": "VI–IX",
+   "page": "194–195",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 164,
    "type": "N",
    "year": 1776,
@@ -60,6 +117,78 @@
    "year": 1782,
    "months": "II–VII",
    "page": "350",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1785,
+   "months": "I–IV",
+   "page": "364–365",
+   "note": "konec řádných křtů",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1768,
+   "page": "411",
+   "note": "děti vojáků, začátek oddílu",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1773,
+   "note": "děti vojáků",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1773,
+   "year_to": 1775,
+   "months": "X–IV",
+   "note": "děti vojáků",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1776,
+   "months": "III–X",
+   "page": "419",
+   "note": "nemanželské děti",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "page": "424–425",
+   "note": "nemanželské děti",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1774,
+   "months": "IV–IV",
+   "page": "440–441",
+   "note": "nemanželské děti",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "I–III",
+   "page": "442",
+   "note": "nemanželské děti",
    "by": "BorgDogCZ"
   }
  ],

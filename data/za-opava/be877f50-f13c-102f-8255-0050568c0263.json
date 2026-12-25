@@ -120,6 +120,23 @@
    "by": "schranka"
   },
   {
+   "scan": 78,
+   "type": "Z",
+   "year": 1871,
+   "months": "III–X",
+   "page": "153–154",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1872,
+   "months": "X–II",
+   "page": "155–156",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 85,
    "type": "Z",
    "year": 1875,
@@ -154,7 +171,7 @@
   },
   {
    "by": "bergermarcel",
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   }
  ]
 }

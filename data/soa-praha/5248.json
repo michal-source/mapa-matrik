@@ -7,9 +7,33 @@
  "signature": "Domašín 04 – O 1755–1837 (po vsích; Znosim pag. 6–7 = sn. 90 (1808–12)",
  "parish": "Domašín 04 – O 1755–1837 (po vsích; Znosim pag. 6–7 = sn. 90 (1808–12)",
  "records": {
-  "O": "1800–1831"
+  "O": "1760–1831"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1783,
+   "by": "schranka"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1796,
+   "by": "schranka"
+  },
   {
    "scan": 89,
    "type": "O",
@@ -27,6 +51,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

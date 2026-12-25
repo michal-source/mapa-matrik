@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1abcc162-1b96-471c-acd9-7925b3fa29e1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1abcc162-1b96-471c-acd9-7925b3fa29e1",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "N": "1681–1698"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1681,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1683,
+   "by": "schranka"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1683,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1685,
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1688,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1694,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1698,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ],
+ "scans": 167
+}

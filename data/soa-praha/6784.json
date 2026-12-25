@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6784",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6784",
+ "signature": "Kondrac 13 – Z 1752–1784 (chronologicky",
+ "parish": "Kondrac 13 – Z 1752–1784 (chronologicky",
+ "records": {
+  "Z": "1752–1779"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1753,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1779,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

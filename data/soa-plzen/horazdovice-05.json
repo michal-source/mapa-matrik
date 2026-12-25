@@ -13,6 +13,23 @@
  },
  "points": [
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1703,
+   "year_to": 1704,
+   "months": "VII–III",
+   "page": "fol. 13",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1704,
+   "months": "III–VI",
+   "page": "fol. 14",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 171,
    "type": "N",
    "year": 1740,
@@ -352,6 +369,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

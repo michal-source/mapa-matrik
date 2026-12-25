@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7902",
+ "url": "https://digi.ceskearchivy.cz/7902",
+ "signature": "Tábor 49",
+ "parish": "Tábor",
+ "records": {
+  "Z": "1873–1881"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1874,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1874,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

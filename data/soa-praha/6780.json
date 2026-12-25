@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6780",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6780",
+ "signature": "Kondrac 09 – O 1684–1784 (chronologicky; pag. 114–115 = 1724 = sn. 61",
+ "parish": "Kondrac 09 – O 1684–1784 (chronologicky; pag. 114–115 = 1724 = sn.",
+ "records": {
+  "O": "1707–1780"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1707,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1713,
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1724,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1780,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

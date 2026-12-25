@@ -25,6 +25,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 70,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
    "scan": 112,
    "type": "O",
    "year": 1825,
@@ -68,6 +74,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-04"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

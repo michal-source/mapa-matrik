@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6146",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6146",
+ "signature": "Jince 04",
+ "parish": "Jince",
+ "records": {
+  "O": "1766–1781"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1781,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

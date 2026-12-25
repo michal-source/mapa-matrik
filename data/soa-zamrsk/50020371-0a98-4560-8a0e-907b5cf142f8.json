@@ -12,6 +12,12 @@
  "scans": 438,
  "points": [
   {
+   "scan": 26,
+   "type": "N",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
    "scan": 75,
    "type": "N",
    "year": 1737,
@@ -40,6 +46,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

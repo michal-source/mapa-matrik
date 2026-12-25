@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "70CF8A2D4FF34F869887B865C6D8792A",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink?xid=70CF8A2D4FF34F869887B865C6D8792A",
+ "signature": "LBC N25 Liboc Vokovice",
+ "parish": "LBC N25 Liboc Vokovice",
+ "records": {
+  "N": "1794–1831"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

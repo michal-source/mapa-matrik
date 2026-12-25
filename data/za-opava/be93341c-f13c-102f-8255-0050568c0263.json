@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93341c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93341c-f13c-102f-8255-0050568c0263",
+ "signature": "Šu X 6",
+ "parish": "Mladoňov",
+ "records": {
+  "Z": "1786–1867"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1791,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1798,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1802,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1808,
+   "place": "Václavov",
+   "by": "schranka"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1845,
+   "place": "Václavov",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 182,
+ "places": [
+  "Mladoňov",
+  "Třemešek",
+  "Václavov"
+ ]
+}

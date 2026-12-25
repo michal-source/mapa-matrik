@@ -7,8 +7,9 @@
  "signature": "Zbynice 05, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Zbynice",
  "records": {
-  "N": "1770–1772",
-  "O": "1770–1772"
+  "N": "1767–1786",
+  "O": "1767–1786",
+  "Z": "1767–1786"
  },
  "points": [
   {
@@ -24,12 +25,22 @@
    "year": 1770,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1779,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

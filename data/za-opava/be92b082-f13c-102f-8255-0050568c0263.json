@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92b082-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92b082-f13c-102f-8255-0050568c0263",
+ "signature": "U X 2",
+ "parish": "Šumvald",
+ "records": {
+  "N": "1730–1771",
+  "O": "1730–1771",
+  "Z": "1730–1771"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1734,
+   "place": "Elend",
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1735,
+   "place": "Elend",
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1738,
+   "place": "Elend",
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1741,
+   "place": "Elend",
+   "by": "schranka"
+  },
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1733,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 484,
+ "places": [
+  "Šumvald",
+  "Břevenec",
+  "Horní Sukolom",
+  "Mirotínek",
+  "Nemrlov",
+  "Malá Strana"
+ ]
+}

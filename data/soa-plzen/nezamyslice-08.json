@@ -31,6 +31,12 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1810,
+   "by": "schranka"
+  },
+  {
    "scan": 123,
    "type": "N",
    "year": 1809,
@@ -76,6 +82,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

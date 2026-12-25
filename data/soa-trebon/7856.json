@@ -7,11 +7,17 @@
  "signature": "Tábor 3",
  "parish": "Tábor",
  "records": {
-  "N": "1740",
-  "O": "1722–1741",
+  "N": "1727–1740",
+  "O": "1720–1741",
   "Z": "1730–1741"
  },
  "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1727,
+   "by": "schranka"
+  },
   {
    "scan": 234,
    "type": "N",
@@ -19,9 +25,21 @@
    "by": "schranka"
   },
   {
+   "scan": 259,
+   "type": "O",
+   "year": 1720,
+   "by": "schranka"
+  },
+  {
    "scan": 263,
    "type": "O",
    "year": 1722,
+   "by": "schranka"
+  },
+  {
+   "scan": 291,
+   "type": "O",
+   "year": 1730,
    "by": "schranka"
   },
   {
@@ -47,6 +65,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "places": [

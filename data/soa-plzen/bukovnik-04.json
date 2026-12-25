@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-04",
+ "signature": "Bukovník 04",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1694",
+  "O": "1706–1718"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1694,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1706,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1718,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

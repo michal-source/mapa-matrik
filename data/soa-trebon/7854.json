@@ -8,7 +8,7 @@
  "parish": "Tábor",
  "records": {
   "N": "1673–1695",
-  "O": "1680–1696",
+  "O": "1674–1696",
   "Z": "1697"
  },
  "points": [
@@ -25,6 +25,24 @@
    "by": "schranka"
   },
   {
+   "scan": 40,
+   "type": "N",
+   "year": 1680,
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1680,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1682,
+   "by": "schranka"
+  },
+  {
    "scan": 110,
    "type": "N",
    "year": 1691,
@@ -37,9 +55,27 @@
    "by": "schranka"
   },
   {
+   "scan": 126,
+   "type": "N",
+   "year": 1694,
+   "by": "schranka"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
    "scan": 132,
    "type": "N",
    "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1674,
    "by": "schranka"
   },
   {
@@ -73,6 +109,12 @@
    "by": "schranka"
   },
   {
+   "scan": 195,
+   "type": "O",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
    "scan": 197,
    "type": "O",
    "year": 1687,
@@ -82,6 +124,12 @@
    "scan": 199,
    "type": "O",
    "year": 1689,
+   "by": "schranka"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1691,
    "by": "schranka"
   },
   {
@@ -107,6 +155,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "places": [

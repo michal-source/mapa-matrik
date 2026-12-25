@@ -14,27 +14,19 @@
  ],
  "points": [
   {
+   "scan": 5,
+   "type": "Z",
+   "year": 1818,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 43,
    "type": "Z",
    "year": 1826,
    "months": "X",
    "page": "41",
    "by": "jindraj"
-  },
-  {
-   "scan": 90,
-   "type": "Z",
-   "year": 1839,
-   "months": "I",
-   "page": "88",
-   "by": "jindraj"
-  },
-  {
-   "scan": 5,
-   "type": "Z",
-   "year": 1818,
-   "months": "VI",
-   "by": "rudakvapil"
   },
   {
    "scan": 50,
@@ -44,11 +36,25 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 73,
+   "type": "Z",
+   "year": 1834,
+   "by": "schranka"
+  },
+  {
    "scan": 79,
    "type": "Z",
    "year": 1837,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1839,
+   "months": "I",
+   "page": "88",
+   "by": "jindraj"
   }
  ],
  "sources": [
@@ -59,6 +65,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5563",
+ "url": "https://digi.ceskearchivy.cz/5563",
+ "signature": "Milevsko 31",
+ "parish": "Milevsko",
+ "records": {
+  "Z": "1805–1814"
+ },
+ "points": [
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1812,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

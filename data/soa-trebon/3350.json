@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3350",
+ "url": "https://digi.ceskearchivy.cz/3350",
+ "signature": "Dražice 2",
+ "parish": "Dražice",
+ "records": {
+  "N": "1791–1801"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1793,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

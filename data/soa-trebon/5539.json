@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5539",
+ "url": "https://digi.ceskearchivy.cz/5539",
+ "signature": "Milevsko 7",
+ "parish": "Milevsko",
+ "records": {
+  "N": "1795–1802"
+ },
+ "points": [
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1801,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

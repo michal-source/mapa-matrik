@@ -202,6 +202,18 @@
    "by": "ochaloup"
   },
   {
+   "scan": 161,
+   "type": "Z",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1848,
+   "by": "schranka"
+  },
+  {
    "scan": 167,
    "type": "Z",
    "year": 1825,
@@ -253,6 +265,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

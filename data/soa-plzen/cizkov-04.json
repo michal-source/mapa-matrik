@@ -7,16 +7,52 @@
  "signature": "Čížkov 04, Matrika narozených Index narozených",
  "parish": "Čížkov",
  "records": {
-  "N": "1740–",
+  "N": "1740–1768",
   "iN": "1740–1787"
  },
  "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1753,
+   "by": "schranka"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
   {
    "scan": 158,
    "type": "N",
    "year": 1760,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
   },
   {
    "scan": 271,
@@ -59,6 +95,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

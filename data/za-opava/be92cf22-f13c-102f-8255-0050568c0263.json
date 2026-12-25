@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92cf22-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92cf22-f13c-102f-8255-0050568c0263",
+ "signature": "U IV 4",
+ "parish": "Libina",
+ "records": {
+  "O": "1760–1784",
+  "N": "1760–1784",
+  "Z": "1760–1784"
+ },
+ "points": [
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1768,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "places": [
+  "Dolní Libina",
+  "Hradec",
+  "Hradečná",
+  "Lipinka",
+  "Mostkov",
+  "Troubelice"
+ ]
+}

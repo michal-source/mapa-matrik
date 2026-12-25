@@ -38,12 +38,32 @@
   "Čečovice": 18791
  },
  "records": {
-  "N": "1701–1714",
-  "iN": "1701–1714"
+  "N": "1701–1720",
+  "iN": "1701–1714",
+  "O": "1701–1720",
+  "Z": "1701–1720"
  },
  "language": "čeština",
  "order": "chronological",
  "points": [
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1710,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1720,
+   "by": "schranka"
+  },
   {
    "scan": 109,
    "type": "iN",
@@ -78,6 +98,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

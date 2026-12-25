@@ -33,6 +33,19 @@
  },
  "points": [
   {
+   "scan": 18,
+   "type": "O",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1808,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 82,
    "type": "O",
    "year": 1817,
@@ -41,6 +54,13 @@
    "place": "Kejnice",
    "note": "1 snímek = 1 strana; Kejnice str. 75–88, za nimi prázdné strany",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1792,
+   "months": "X",
+   "by": "rudakvapil"
   },
   {
    "scan": 107,
@@ -69,20 +89,6 @@
    "place": "Žichovice",
    "note": "konec oddílu",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 80,
-   "type": "O",
-   "year": 1808,
-   "months": "II",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 99,
-   "type": "O",
-   "year": 1792,
-   "months": "X",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -97,6 +103,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

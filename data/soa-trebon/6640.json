@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6640",
+ "url": "https://digi.ceskearchivy.cz/6640",
+ "signature": "Prachatice 4",
+ "parish": "Prachatice",
+ "records": {
+  "N": "1721–1760"
+ },
+ "district": "Prachatice",
+ "scans": 452,
+ "places": [
+  "Prachatice"
+ ],
+ "points": [
+  {
+   "scan": 405,
+   "type": "N",
+   "year": 1759,
+   "months": "III–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 425,
+   "type": "N",
+   "year": 1737,
+   "year_to": 1738,
+   "note": "nemanželské děti",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  "signature": "Radnice (RO) 04",
  "parish": "Radnice (RO)",
  "records": {
-  "Z": "1748–1749"
+  "Z": "1748–1761"
  },
  "scans": 132,
  "points": [
@@ -24,6 +24,12 @@
    "year": 1749,
    "months": "XII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1761,
+   "by": "schranka"
   }
  ],
  "notes": [
@@ -33,6 +39,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

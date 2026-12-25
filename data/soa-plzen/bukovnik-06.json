@@ -7,12 +7,42 @@
  "signature": "Bukovník 06",
  "parish": "Bukovník",
  "records": {
-  "N": "1779",
+  "N": "1765–1779",
   "O": "1768",
-  "Z": "1774"
+  "Z": "1761–1774"
  },
  "scans": 253,
  "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
   {
    "scan": 109,
    "type": "N",
@@ -26,6 +56,18 @@
    "year": 1768,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1769,
+   "by": "schranka"
   },
   {
    "scan": 251,
@@ -42,6 +84,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

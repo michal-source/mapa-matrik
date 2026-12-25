@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7903",
+ "url": "https://digi.ceskearchivy.cz/7903",
+ "signature": "Tábor 50",
+ "parish": "Tábor",
+ "records": {
+  "Z": "1881–1889"
+ },
+ "points": [
+  {
+   "scan": 418,
+   "type": "Z",
+   "year": 1887,
+   "by": "schranka"
+  },
+  {
+   "scan": 463,
+   "type": "Z",
+   "year": 1888,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

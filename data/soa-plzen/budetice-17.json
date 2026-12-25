@@ -21,6 +21,18 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1804,
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
    "scan": 31,
    "type": "Z",
    "year": 1801,
@@ -33,6 +45,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-27"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "964B170A4B95484CB58386AD28AA5F00",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink?xid=964B170A4B95484CB58386AD28AA5F00",
+ "signature": "VÍT N6 Vít",
+ "parish": "VÍT N6 Vít",
+ "records": {
+  "N": "1753–1770"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

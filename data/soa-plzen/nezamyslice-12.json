@@ -42,6 +42,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 20,
+   "type": "O",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
    "scan": 26,
    "type": "O",
    "year": 1695,
@@ -51,20 +57,17 @@
    "by": "ondrnovy"
   },
   {
-   "scan": 153,
-   "type": "Z",
-   "year": 1695,
-   "year_to": 1744,
-   "place": "Kejnice",
-   "note": "začátek zemřelých Kejnic (fol. 157–167 = sn. 153–162)",
-   "by": "ondrnovy"
-  },
-  {
    "scan": 33,
    "type": "O",
    "year": 1728,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1697,
+   "by": "schranka"
   },
   {
    "scan": 80,
@@ -81,6 +84,33 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 90,
+   "type": "O",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1697,
+   "by": "schranka"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1695,
+   "year_to": 1744,
+   "place": "Kejnice",
+   "note": "začátek zemřelých Kejnic (fol. 157–167 = sn. 153–162)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 155,
    "type": "Z",
    "year": 1712,
@@ -93,6 +123,36 @@
    "year": 1720,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1719,
+   "by": "schranka"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1730,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -103,6 +163,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ]
 }

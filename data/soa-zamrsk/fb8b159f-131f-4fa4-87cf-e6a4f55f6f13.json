@@ -7,13 +7,31 @@
  "signature": "Sbírka Východočeského",
  "parish": "Sbírka Východočeského",
  "records": {
-  "O": "1699"
+  "O": "1693–1722"
  },
  "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1693,
+   "by": "schranka"
+  },
   {
    "scan": 40,
    "type": "O",
    "year": 1699,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1722,
    "by": "schranka"
   }
  ],
@@ -21,6 +39,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
   }
  ],
  "scans": 226

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7772",
+ "url": "https://digi.ceskearchivy.cz/7772",
+ "signature": "Šebířov 4",
+ "parish": "Šebířov",
+ "records": {
+  "N": "1743–1761",
+  "O": "1743–1761",
+  "Z": "1743–1761"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}

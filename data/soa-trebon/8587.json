@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8587",
+ "url": "https://digi.ceskearchivy.cz/8587",
+ "signature": "Volyně 46",
+ "parish": "Volyně",
+ "records": {
+  "iN": "1618–1747"
+ },
+ "district": "Strakonice",
+ "scans": 116,
+ "points": [
+  {
+   "scan": 15,
+   "type": "iN",
+   "letters": "D",
+   "note": "konec písmene",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1680,
+   "year_to": 1735,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1736,
+   "year_to": 1747,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

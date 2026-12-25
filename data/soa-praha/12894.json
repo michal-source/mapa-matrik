@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12894",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12894",
+ "signature": "Postupice 32 – Z 5/1784–1785 (6 sn.",
+ "parish": "Postupice 32 – Z 5/1784–1785 (6 sn.",
+ "records": {
+  "Z": "1784"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1784,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-25"
+  }
+ ]
+}
