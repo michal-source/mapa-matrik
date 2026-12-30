@@ -39,6 +39,24 @@
    "year": 1836,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1808,
+   "by": "michal-source"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1813,
+   "by": "michal-source"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1835,
+   "by": "michal-source"
   }
  ],
  "sources": [
